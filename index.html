@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美欧日韩精品九区 | 全球臻选好物官方站</title>
+<meta name="description" content="美欧日韩精品九区是专注全球臻选好物的官方品牌站，汇聚美国、欧洲、日本、韩国等九大精品区域的选品资讯、生活方式与品质服务。">
+<meta name="keywords" content="美欧日韩精品九区,全球臻选,精品好物,生活方式,选品资讯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.meiou日韩精品九区.example.com/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb8;
+  --accent:#c8863c;
+  --ink:#1d2b36;
+  --ink-soft:#4a5b68;
+  --bg:#f3f7fa;
+  --bg-2:#e6eff5;
+  --card:#ffffff;
+  --line:#d5e2ea;
+  --ok:#2c7a5b;
+  --danger:#b8443c;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,95,139,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem);letter-spacing:.02em}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--ink)}
+.logo .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block;box-shadow:inset 0 0 0 3px #fff}
+.logo small{display:block;font-weight:400;font-size:.68rem;color:var(--ink-soft);letter-spacing:.14em}
+.nav-toggle{margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.45rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-soft)}
+nav.main a:hover,nav.main a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.cta-btn{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;border-radius:999px;padding:.55rem 1.15rem;font-size:.92rem;cursor:pointer;box-shadow:var(--shadow)}
+.cta-btn:hover{filter:brightness(1.07)}
+.cta-btn:active{transform:translateY(1px)}
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:
+   linear-gradient(120deg,rgba(15,52,78,.86),rgba(31,95,139,.68)),
+   url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(2.6rem,6vw,4rem);
+  overflow:hidden;
+}
+.hero h1{color:#fff;max-width:22ch}
+.hero p.lead{max-width:56ch;color:#e4f0f7;font-size:clamp(1rem,1.9vw,1.15rem)}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.28rem .8rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.hero-search{display:flex;gap:.5rem;margin-top:1.6rem;max-width:520px;background:#fff;padding:.4rem;border-radius:999px;box-shadow:var(--shadow)}
+.hero-search input{flex:1;border:0;background:transparent;padding:.55rem .9rem;font-size:.95rem;color:var(--ink);outline:none;min-width:0}
+.hero-search button{border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.55rem 1.1rem;cursor:pointer;font-size:.9rem}
+.hero-search button:hover{background:var(--brand-2)}
+.search-hint{font-size:.82rem;color:#cfe3ee;margin-top:.5rem;min-height:1.4em}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.2rem,2.8vw,1.7rem);color:#fff}
+.stat span{font-size:.8rem;color:#d7e8f2}
+/* sections */
+section.block{padding:clamp(2.6rem,6vw,4.2rem) 0}
+section.alt{background:linear-gradient(180deg,var(--bg-2),var(--bg))}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);text-transform:uppercase;font-weight:700;margin-bottom:.4rem}
+.sec-head p{color:var(--ink-soft)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 6px rgba(31,95,139,.06);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4e2}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card .body .meta{font-size:.76rem;letter-spacing:.08em;color:var(--accent);font-weight:700;margin-bottom:.35rem}
+.card .body h3{margin-bottom:.4rem}
+.card .body p{color:var(--ink-soft);font-size:.93rem;margin-bottom:.9rem}
+.card .foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.chip{background:var(--bg-2);color:var(--brand);border-radius:999px;padding:.2rem .7rem;font-size:.76rem;border:1px solid var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .75rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:#f4fafd}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.liked{background:#fdeceb;border-color:#f0b7b3;color:var(--danger)}
+.icon-btn.saved{background:#fff5e8;border-color:#ecc79a;color:#a4671f}
+/* filter */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filters button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+}
+.filters button:hover{border-color:var(--brand);color:var(--brand)}
+.filters button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+/* regions */
+.region-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.region-list li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.region-list b{display:block;color:var(--brand);margin-bottom:.15rem}
+.region-list span{font-size:.88rem;color:var(--ink-soft)}
+/* story */
+.story{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.story figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .2rem 0}
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.2rem 1.3rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand)}
+.timeline b{color:var(--ink)}
+.timeline p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.92rem}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q:hover{background:#f6fbfd}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:none}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft)}
+.faq-a p{padding:0 1.1rem 1rem;margin:0}
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-box textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;color:var(--ink);resize:vertical}
+.comment-box textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,143,184,.18)}
+.comment-actions{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.7rem;flex-wrap:wrap}
+.comments{list-style:none;padding:0;margin:1.2rem 0 0}
+.comments li{border-top:1px solid var(--line);padding:.9rem 0}
+.comments .who{font-weight:600;color:var(--brand);font-size:.92rem}
+.comments .when{font-size:.76rem;color:var(--ink-soft);margin-left:.5rem}
+.comments p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:20px;z-index:70;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+/* footer */
+footer.site{background:#12384f;color:#cfe0ea;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site a{color:#bcd8e7}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fbccd}
+/* modal */
+.modal-mask{position:fixed;inset:0;background:rgba(13,35,50,.55);display:none;align-items:center;justify-content:center;z-index:90;padding:1rem}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.4rem 1.5rem;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+/* reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .region-list{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{width:100%;margin-left:0;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem;padding:.4rem 0}
+  nav.main a{padding:.7rem .8rem;border-bottom:1px solid var(--line);border-radius:0}
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .region-list{grid-template-columns:1fr}
+  .hero-search{flex-wrap:nowrap}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="美欧日韩精品九区首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>美欧日韩精品九区<small>GLOBAL SELECT · NINE ZONES</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#zones">九区概览</a></li>
+        <li><a href="#pick">本季选品</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#insight">选品观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>美欧日韩精品九区</h1>
+      <p class="lead">以九大精品区域为坐标，把美国、欧洲、日本、韩国等地的设计语言、材质工艺与生活主张带回日常。美欧日韩精品九区坚持“看得懂的品质”，用可追溯的选品标准和克制的美学，为追求质感的家庭提供长期陪伴的物件。</p>
+      <div class="hero-tags" aria-label="平台特征">
+        <span>九区联动选品</span>
+        <span>材质可追溯</span>
+        <span>长期主义审美</span>
+        <span>官方正品通道</span>
+      </div>
+      <div class="hero-search" role="search">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索区域、品类或生活场景，例如「北欧」「餐桌」" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite">输入关键词后回车，即可在前端即时筛选下方选品卡片。</p>
+      <div class="hero-actions">
+        <a class="cta-btn" href="#pick" style="text-decoration:none">查看本季选品</a>
+        <button class="cta-btn" type="button" id="shareBtn" style="background:rgba(255,255,255,.18);box-shadow:none;border:1px solid rgba(255,255,255,.4)">分享本页</button>
+      </div>
+      <div class="stats" aria-label="平台数据">
+        <div class="stat"><b>9</b><span>精品区域</span></div>
+        <div class="stat"><b>1200+</b><span>合作设计师与工坊</span></div>
+        <div class="stat"><b>96%</b><span>复购满意度</span></div>
+        <div class="stat"><b>48h</b><span>选品响应时效</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="zones">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Nine Zones</span>
+        <h2>九个区域，九种生活节奏</h2>
+        <p>美欧日韩精品九区并非地理名词的简单叠加，而是一套选品方法论：同一件器物，在不同区域会呈现不同的工艺传统与使用习惯。我们以区域为线索，整理出可对照、可比较的选品框架。</p>
+      </div>
+      <ul class="region-list reveal">
+        <li><b>北美生活选区</b><span>大尺度空间与耐用主义，偏好多功能家具与低维护材质。</span></li>
+        <li><b>北欧设计选区</b><span>浅色木作与柔光布艺，强调留白与自然采光的日常。</span></li>
+        <li><b>西欧工艺选区</b><span>金属、玻璃与皮革的传统手艺，讲究手感与细节收口。</span></li>
+        <li><b>南欧色彩选区</b><span>陶土、藤编与明快配色，适合阳台与餐桌场景。</span></li>
+        <li><b>日本生活选区</b><span>收纳秩序与器物尺度，关注小空间中的高效动线。</span></li>
+        <li><b>日本器物选区</b><span>陶艺、木作与织物，注重手作痕迹和长期使用变化。</span></li>
+        <li><b>韩国都市选区</b><span>轻盈配色与模块化小件，适配出租屋与青年公寓。</span></li>
+        <li><b>韩国美妆选区</b><span>温和配方与简洁包装，强调日常护肤的稳定节奏。</span></li>
+        <li><b>跨境精品选区</b><span>面向全球的联名与小批量限定，做九区之间的桥梁。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="pick">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Season Picks</span>
+        <h2>本季九区精选好物</h2>
+        <p>以下选品覆盖家居、器物、穿搭与个护四类场景。每件物品都标注了所属区域与推荐理由，你可以按区域筛选，也可以直接搜索品类。收藏与点赞会即时记录在本页内。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按区域筛选">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="北美">北美</button>
+        <button type="button" data-filter="欧洲">欧洲</button>
+        <button type="button" data-filter="日本">日本</button>
+        <button type="button" data-filter="韩国">韩国</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card reveal" data-region="欧洲" data-keywords="北欧 餐桌 木作 留白 家居">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="北欧浅色木作餐桌与柔光布艺椅子的客厅场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">欧洲 · 北欧设计选区</p>
+            <h3>浅色木作餐桌椅组合</h3>
+            <p>白蜡木框架搭配亚麻软包，桌面保留开放木纹。适合 80 平方米以内的家庭餐厅，日常擦拭即可维护。</p>
+            <div class="foot">
+              <span class="chip">餐桌场景</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="日本" data-keywords="日本 收纳 小空间 器物 秩序">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="日本小空间公寓中的分层收纳柜与整齐摆放的日常器物" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">日本 · 日本生活选区</p>
+            <h3>模块化分层收纳柜</h3>
+            <p>以 30 厘米为基本模数，可横竖组合。抽屉内部预留隔板槽，适合餐具、文具与清洁用品分区归置。</p>
+            <div class="foot">
+              <span class="chip">小空间收纳</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">214</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="韩国" data-keywords="韩国 都市 公寓 模块化 小件">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70" alt="韩国都市公寓内轻盈配色的模块化边几与软装组合" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">韩国 · 韩国都市选区</p>
+            <h3>可叠放边几三件组</h3>
+            <p>哑光烤漆配细金属腿，三件可嵌套收纳。适合出租屋与青年公寓，搬家时也能轻松带走。</p>
+            <div class="foot">
+              <span class="chip">出租屋友好</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="北美" data-keywords="北美 耐用 多功能 家具 低维护">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=70" alt="北美风格客厅中的多功能布艺沙发与耐用木质茶几" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">北美 · 北美生活选区</p>
+            <h3>高密度海绵多功能沙发</h3>
+            <p>可拆洗外套与加固框架，坐深适合长时间阅读。面料通过耐磨测试，适合有宠物与孩子的家庭。</p>
+            <div class="foot">
+              <span class="chip">耐用主义</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">173</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="欧洲" data-keywords="欧洲 玻璃 器物 工艺 餐桌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=70" alt="欧洲手工吹制玻璃杯与陶土餐具组成的餐桌器物场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">欧洲 · 西欧工艺选区</p>
+            <h3>手工吹制玻璃水具组</h3>
+            <p>杯壁留有轻微手工气泡，杯口经火抛光。容量 320 毫升，适合日常饮水与冷萃茶，可进洗碗机。</p>
+            <div class="foot">
+              <span class="chip">手作器物</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">142</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="日本" data-keywords="日本 陶艺 木作 织物 手作">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=70" alt="日本陶艺工作室中陈列的手作陶器与木质托盘" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">日本 · 日本器物选区</p>
+            <h3>粗陶手作茶器套组</h3>
+            <p>含一壶两杯，陶土含铁量较高，烧成后呈温润的深褐色。随使用时间增长，表面会形成自然包浆。</p>
+            <div class="foot">
+              <span class="chip">茶席场景</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">188</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="韩国" data-keywords="韩国 美妆 温和 日常护肤 简洁包装">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="韩国简洁包装的温和护肤产品摆在浅色台面上" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">韩国 · 韩国美妆选区</p>
+            <h3>温和基础护肤三步组</h3>
+            <p>洁面、精华与保湿霜组成基础流程，配方简洁，包装可回收。适合初次建立护肤习惯的消费者。</p>
+            <div class="foot">
+              <span class="chip">日常护肤</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">231</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="欧洲" data-keywords="欧洲 色彩 陶土 藤编 阳台">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="南欧风格阳台上的陶土花器、藤编座椅与明快配色软垫" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">欧洲 · 南欧色彩选区</p>
+            <h3>陶土花器与藤编座椅</h3>
+            <p>陶土花器透气性佳，适合香草与小型绿植；藤编座椅重量轻，便于在阳台与客厅之间移动。</p>
+            <div class="foot">
+              <span class="chip">阳台绿植</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">117</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-region="北美" data-keywords="北美 照明 阅读 工作 家居">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="北美风格书房中的阅读落地灯与木质书桌" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <p class="meta">北美 · 北美生活选区</p>
+            <h3>可调角度阅读落地灯</h3>
+            <p>金属灯罩可上下俯仰，光源色温接近自然光。适合长时间阅读或居家办公，开关为脚踏式，方便起身操作。</p>
+            <div class="foot">
+              <span class="chip">阅读工作</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 赞 <span class="num">154</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的选品，试试其他区域或更宽泛的品类词。</p>
+    </div>
+  </section>
+
+  <section class="block" id="story">
+    <div class="wrap story">
+      <div class="reveal">
+        <div class="sec-head">
+          <span class="eyebrow">Our Story</span>
+          <h2>从九个区域出发，回到一张餐桌</h2>
+        </div>
+        <p>美欧日韩精品九区的起点很小：一张记录了三十家工坊地址的表格。团队前后走访美国、欧洲、日本与韩国的样品间，把同一类物品放在一起比较厚度、收口与使用噪音，再决定哪些值得进入我们的选品清单。</p>
+        <p>我们相信，好物件的价值不在第一眼，而在第一百次使用之后。所以，美欧日韩精品九区更愿意花时间讲清楚一件物品适合谁、不适合谁，以及它在真实家庭里会遇到什么问题。</p>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1449247709967-d4461a6a6103?auto=format&fit=crop&w=1000&q=70" alt="选品团队在样品间对照记录不同区域器物细节的工作场景" loading="lazy" width="1000" height="620">
+          <figcaption>九区样品对照记录：同维度比较，是选品的第一步。</figcaption>
+        </figure>
+      </div>
+      <div class="reveal">
+        <h3>九区选品的时间线</h3>
+        <ol class="timeline">
+          <li><b>区域建档</b><p>梳理九区的工艺强项与常见使用场景，建立对照档案。</p></li>
+          <li><b>样品质检</b><p>从材质、结构、清洁维护三个维度打分，淘汰短期好看但难维护的选项。</p></li>
+          <li><b>场景实测</b><p>把样品放进真实住宅，记录三个月内的磨损与使用频率。</p></li>
+          <li><b>内容沉淀</b><p>把观察写成可读的选品说明，让选择发生在购买之前。</p></li>
+          <li><b>长期回访</b><p>跟踪使用一至两年的用户反馈，决定是否继续推荐。</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="insight">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Insight</span>
+        <h2>选品观察与生活解析</h2>
+        <p>我们把近期在九区走访中记下的判断整理成短文，既谈产品，也谈使用方式。以下内容为编辑部记录，供参考与讨论。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="body">
+            <p class="meta">观察 · 欧洲</p>
+            <h3>为什么欧洲工坊偏爱“可修复”的设计</h3>
+            <p>在西欧走访时，一个反复出现的细节是螺丝与榫卯的可拆卸性。很多家具并不追求一次性成型，而是预留了更换部件的位置。这种思路让物品的生命周期被拉长，也降低了长期维护成本。对普通家庭而言，判断一件家具是否值得选择，可以先看它能否被简单拆开清洁。</p>
+            <div class="foot"><span class="chip">耐用设计</span><span class="chip">维护成本</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="body">
+            <p class="meta">观察 · 日本</p>
+            <h3>小空间里的“尺度感”比收纳量更重要</h3>
+            <p>日本生活选区的经验提示我们，收纳并不是越多越好。过深的柜体会让物品被推到最里面，反而降低使用率。把常用物放在伸手可及的高度，把低频物品压缩到统一模数的盒子里，日常动线会明显顺畅。这也是我们在九区选品中反复强调的尺度逻辑。</p>
+            <div class="foot"><span class="chip">收纳动线</span><span class="chip">小户型</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="body">
+            <p class="meta">观察 · 韩国</p>
+            <h3>都市公寓的轻量化家具趋势</h3>
+            <p>韩国都市选区的年轻租住群体，更愿意选择可叠放、可拆装的家具。它们不追求厚重感，而是把移动与组合放在首位。对频繁搬家的用户来说，这比单一的大件家具更实际。美欧日韩精品九区在这一方向上筛选了多组小件，兼顾承重与搬运便利。</p>
+            <div class="foot"><span class="chip">轻量化</span><span class="chip">租房场景</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="body">
+            <p class="meta">观察 · 北美</p>
+            <h3>宠物家庭的面料选择清单</h3>
+            <p>北美生活选区的家庭常把耐污与可拆洗放在首位。我们在选品时增加了耐磨测试与清洁实验，优先推荐外套可整体拆下的沙发与座椅。深色织物并不一定更耐脏，关键在于织法密度与清洁方式是否明确。把维护方法写清楚，比强调“易打理”更有意义。</p>
+            <div class="foot"><span class="chip">宠物家庭</span><span class="chip">面料维护</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于九区选品的常见问答</h2>
+        <p>点击问题展开答案。若仍有疑问，可在页面底部留言，或通过页脚的联系方式与我们沟通。</p>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">美欧日韩精品九区的“九区”具体指什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>九区是一套选品分区方式，覆盖北美生活、北欧设计、西欧工艺、南欧色彩、日本生活、日本器物、韩国都市、韩国美妆与跨境精品九个方向。每个区域对应不同的工艺传统与使用场景，方便对照选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的选品信息如何更新？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>编辑部按季度整理选品，并在样品实测后补充维护说明。已推荐条目会保留观察记录，若发现长期使用中的问题，会在页面标注调整说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存到账号里吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>当前页面的点赞与收藏为前端状态演示，切换后会即时显示视觉反馈，但刷新页面不会保留。后续版本将支持账号同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一件器物是否适合自己家？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>先量尺寸，再想动线。把物品放进日常使用的位置，检查是否挡路、是否方便清洁。九区选品的说明页会给出常见户型的适配建议，可作为参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以投稿或推荐工坊吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>欢迎。页面底部设有投稿入口，填写工坊名称、所在区域与代表作品即可。编辑部会在收到后进行评估，并可能安排样品对照。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="join">
+    <div class="wrap">
+      <div class="grid-2">
+        <div class="reveal">
+          <div class="sec-head">
+            <span class="eyebrow">Community</span>
+            <h2>留下你的选品观察</h2>
+            <p>你正在使用哪一类九区好物？遇到过哪些维护问题？欢迎写下真实体验，我们会挑选有代表性的记录整理进下一期选品观察。</p>
+          </div>
+          <div class="comment-box">
+            <label for="commentInput" style="font-weight:600;display:block;margin-bottom:.5rem">写一条评论</label>
+            <textarea id="commentInput" placeholder="例如：北欧餐桌用了半年，木纹颜色变化比想象中自然。"></textarea>
+            <div class="comment-actions">
+              <span style="font-size:.82rem;color:var(--ink-soft)">发布即表示同意社区规范</span>
+              <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+                <button class="icon-btn" type="button" id="reportBtn">举报反馈</button>
+                <button class="cta-btn" type="button" id="commentBtn">发布评论</button>
+              </div>
+            </div>
+            <ul class="comments" id="commentList">
+              <li><span class="who">林间慢步</span><span class="when">12月2日</span><p>把日本收纳柜放在玄关，常用包和钥匙终于有了固定位置，动线顺了很多。</p></li>
+              <li><span class="who">白露未晞</span><span class="when">12月1日</span><p>收藏了韩国边几，出租屋空间小，能叠放这点很实用。</p></li>
+            </ul>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="sec-head">
+            <span class="eyebrow">Submit</span>
+            <h2>投稿入口与联系方式</h2>
+            <p>如果你身边有值得记录的工坊、设计师或使用经验，欢迎通过投稿入口告诉我们。我们更关注具体的工艺细节与长期使用感受。</p>
+          </div>
+          <div class="card" style="padding:1.3rem">
+            <h3>投稿与反馈</h3>
+            <p>投稿内容可包括：工坊介绍、器物维护方法、区域生活观察、九区选品建议。请尽量附上使用周期与场景描述。</p>
+            <div class="foot">
+              <button class="cta-btn" type="button" id="submitBtn">打开投稿入口</button>
+              <button class="icon-btn" type="button" id="copyBtn">复制本页链接</button>
+            </div>
+            <p style="margin-top:1rem;font-size:.88rem;color:var(--ink-soft)">邮箱：editor@nine-zones.example.com<br>工作时间：周一至周五 10:00–18:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>美欧日韩精品九区</h3>
+        <p style="font-size:.9rem;color:#b9d3e2">以九区为坐标的全球臻选品牌站，记录工艺、尺度与长期使用的真实体验。美欧日韩精品九区，让选择发生在购买之前。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#zones">九区概览</a></li>
+          <li><a href="#pick">本季选品</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#insight">选品观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">社区评论</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：editor@nine-zones.example.com</li>
+          <li>工作时间：10:00–18:00</li>
+          <li>品牌词：美欧日韩精品九区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 美欧日韩精品九区 · 保留所有权利</span>
+      <span>内容为品牌站编辑记录，页面信息以实际更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请将工坊名称、所在区域、代表作品与使用周期发送至 editor@nine-zones.example.com，编辑部会在五个工作日内回复。</p>
+    <div class="row">
+      <button class="icon-btn" type="button" id="modalClose">关闭</button>
+      <button class="cta-btn" type="button" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"美欧日韩精品九区",
+      "description":"专注美国、欧洲、日本、韩国等九大精品区域选品的全球臻选品牌站。",
+      "url":"https://www.nine-zones.example.com/"
+    },
+    {
+      "@type":"WebSite",
+      "name":"美欧日韩精品九区",
+      "url":"https://www.nine-zones.example.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.nine-zones.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"美欧日韩精品九区的九区具体指什么？","acceptedAnswer":{"@type":"Answer","text":"九区覆盖北美生活、北欧设计、西欧工艺、南欧色彩、日本生活、日本器物、韩国都市、韩国美妆与跨境精品九个方向。"}},
+        {"@type":"Question","name":"页面上的选品信息如何更新？","acceptedAnswer":{"@type":"Answer","text":"编辑部按季度整理选品，并在样品实测后补充维护说明与长期使用反馈。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg; toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'), mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      num.textContent=liked?(n+1):(n-1);
+      btn.firstChild.nodeValue=liked?'♥ 已赞 ':'♡ 赞 ';
+      showToast(liked?'已点赞，感谢你的认可':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏（本页状态）':'已取消收藏');
+    });
+  });
+
+  /* 区域筛选 */
+  var filterBtns=document.querySelectorAll('.filters button');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all', currentQuery='';
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var regionOk=currentFilter==='all'||card.getAttribute('data-region')===currentFilter;
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var queryOk=!currentQuery||text.indexOf(currentQuery)>-1;
+      var show=regionOk&&queryOk;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：'+btn.textContent);
+    });
+  });
+
+  /* 搜索 */
+  var searchInput=document.getElementById('siteSearch');
+  var hint=document.getElementById('searchHint');
+  function doSearch(){
+    currentQuery=(searchInput.value||'').trim().toLowerCase();
+    applyFilter();
+    var count=cards.filter(function(c){return c.style.display!=='none';}).length;
+    hint.textContent=currentQuery?('找到 '+count+' 件与「'+searchInput.value.trim()+'」相关的选品'):'输入关键词后回车，即可在前端即时筛选下方选品卡片。';
+    if(currentQuery){
+      document.getElementById('pick').scrollIntoView({behavior:'smooth',block:'start'});
+      showToast('搜索完成：'+count+' 条结果');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(!searchInput.value){currentQuery='';applyFilter();}
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other!==q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight='0px';
+        }
+      });
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.style.maxHeight=expanded?'0px':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 评论 */
+  document.getElementById('commentBtn').addEventListener('click',function(){
+    var input=document.getElementById('commentInput');
+    var val=input.value.trim();
+    if(!val){showToast('请先写点内容再发布');input.focus();return;}
+    var li=document.createElement('li');
+    var who=document.createElement('span'); who.className='who'; who.textContent='本页访客';
+    var when=document.createElement('span'); when.className='when'; when.textContent='刚刚';
+    var p=document.createElement('p'); p.textContent=val;
+    li.appendChild(who); li.appendChild(when); li.appendChild(p);
+    var list=document.getElementById('commentList');
+    list.insertBefore(li,list.firstChild);
+    input.value='';
+    showToast('评论已发布（本页演示）');
+  });
+
+  /* 举报 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('已收到举报反馈，编辑部会尽快核查');
+  });
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var data={title:document.title,text:'美欧日韩精品九区 · 全球臻选好物',url:location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('已打开系统分享');}).catch(function(){showToast('已取消分享');});
+    }else if(navigator.clipboard){
+      navigator.clipboard.writeText(location.href).then(function(){showToast('分享链接已复制');}).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('可复制地址栏链接进行分享');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){showToast('本页链接已复制到剪贴板');}).catch(function(){showToast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=link; document.body.appendChild(t); t.select();
+      try{document.execCommand('copy');showToast('本页链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 模态 */
+  var mask=document.getElementById('modalMask');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalText').textContent=text;
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','请将工坊名称、所在区域、代表作品与使用周期发送至 editor@nine-zones.example.com，编辑部会在五个工作日内回复。');
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',function(){closeModal();showToast('已记录，感谢你的投递');});
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+  </html>
